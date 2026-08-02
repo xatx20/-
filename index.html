@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>趣玩资源库 - 单机游戏·软件工具·学习资料·电子书</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui, PingFang SC, sans-serif;}
+body {
+  background-color: #f8f9fa;
+  padding: 16px;
+  padding-bottom: 50px;
+}
+
+/* 顶部公告栏 科技蓝渐变（和原图棕色区分） */
+.top-banner {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: #fff;
+  font-size: 17px;
+  padding: 16px 22px;
+  border-radius: 999px;
+  margin: 12px 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 3px 12px rgba(37, 99, 235, 0.25);
+}
+
+/* 搜索框 */
+.search-box {
+  width: 100%;
+  padding: 14px 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 22px;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* 单条资源条目样式 */
+.resource-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 14px 18px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 16px;
+}
+.item-text {
+  font-size: 17px;
+  color: #1e293b;
+  line-height: 1.4;
+}
+.tag-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.cloud-tag {
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 5px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.download-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 9px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.download-btn:hover {
+  background: #1d4ed8;
+}
+
+/* 分类标题 */
+.classify-title {
+  font-size: 23px;
+  font-weight: 700;
+  margin: 36px 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #1e293b;
+}
+.classify-title::before {
+  content: "";
+  width: 7px;
+  height: 24px;
+  background: #2563eb;
+  border-radius: 3px;
+}
+
+/* 6宫格分类卡片布局 */
+.card-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.classify-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 26px 12px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+.classify-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+/* 圆形图标背景 */
+.icon-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+}
+.icon-game { background: #f97316; color: #fff; }
+.icon-tool { background: #10b981; color: #fff; }
+.icon-study { background: #3b82f6; color: #fff; }
+.icon-book { background: #8b5cf6; color: #fff; }
+.icon-code { background: #06b6d4; color: #fff; }
+.icon-more { background: #f43f5e; color: #fff; }
+
+.card-name {
+  font-size: 19px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+.card-num {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* 底部提示栏（弱化厚重边框，渐变浅绿） */
+.footer-notice {
+  background: linear-gradient(135deg, #86efac, #4ade80);
+  border-radius: 20px;
+  padding: 20px 16px;
+  text-align: center;
+  color: #065f46;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.footer-desc {
+  font-size: 16px;
+  margin-top: 8px;
+  opacity: 0.8;
+}
+</style>
+</head>
+<body>
+
+<!-- 顶部公告 -->
+<div class="top-banner">
+  🎮 单机游戏、实用软件、学习资料、电子书每日更新，一键保存网盘
+</div>
+
+<!-- 搜索框 -->
+<input class="search-box" placeholder="搜索游戏名称、软件、教材、电子书...">
+
+<!-- 单条资源示例 -->
+<div class="resource-item">
+  <div class="item-text">每日资源更新汇总</div>
+  <div class="tag-box">
+	<span class="cloud-tag">聚宝阁</span>
+	<a href="https://vlink.cc/love7" class="download-btn">领取</a>
+  </div>
+</div>
+
+<!-- 资料分类标题 -->
+<h2 class="classify-title">📁 资料分类</h2>
+
+<!-- 6个分类（完全匹配你的主营品类） -->
+<div class="card-wrap">
+  <a href="https://pan.quark.cn/s/a8d1b4765d89" class="classify-card">
+	<div class="icon-circle icon-game">🎮</div>
+	<div class="card-name">单机游戏</div>
+	<div class="card-num">424 个资源</div>
+  </a>
+
+  <a href="https://pan.quark.cn/s/59624a4595f2" class="classify-card">
+	<div class="icon-circle icon-tool">⚙️</div>
+	<div class="card-name">软件工具</div>
+	<div class="card-num">23 个资源</div>
+  </a>
+
+  <a href="https://pan.quark.cn/s/58c491858b64" class="classify-card">
+	<div class="icon-circle icon-study">📚</div>
+	<div class="card-name">学习资料</div>
+	<div class="card-num">347 个资源</div>
+  </a>
+
+  <a href="https://pan.quark.cn/s/e83889ecd59a" class="classify-card">
+	<div class="icon-circle icon-book">📖</div>
+	<div class="card-name">精选电子书</div>
+	<div class="card-num">9 个资源</div>
+  </a>
+
+  <a href="https://pan.quark.cn/s/36e211546298" class="classify-card">
+	<div class="icon-circle icon-code">💻</div>
+	<div class="card-name">生财有术</div>
+	<div class="card-num">5 个资源</div>
+  </a>
+
+  <a href="https://pan.quark.cn/s/38f90a0deac9" class="classify-card">
+	<div class="icon-circle icon-more">📦</div>
+	<div class="card-name">天涯神贴</div>
+	<div class="card-num">1757 个资源</div>
+  </a>
+</div>
+
+<!-- 底部收藏提示 -->
+<div class="footer-notice">
+  📌 收藏本站，下次打开迅雷搜索《花花共享》直达
+<div class="footer-desc">复制本站网址即可永久保存</div>
+</div>
+```
+
+  <div class="footer-desc">所有资源仅供个人学习交流使用</div>
+</div>
+
+</body>
+</html>
